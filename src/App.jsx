@@ -50,7 +50,8 @@ function App() {
       >
         Calculate
       </button>
-      <p>{result}</p>
+      <p>Operator: {operator}</p>
+      <p>Result: {result}</p>
     </div>
   );
 }
