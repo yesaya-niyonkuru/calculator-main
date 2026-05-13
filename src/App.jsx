@@ -7,19 +7,23 @@ function App() {
   const [result, setResult] = useState(0);
 
   function handleOperation() {
-    switch (operator) {
-      case "add":
-        setResult(firstValue + secondValue);
-        break;
-      case "sub":
-        setResult(firstValue - secondValue);
-        break;
-      case "multiply":
-        setResult(firstValue * secondValue);
-        break;
-      case "divide":
-        setResult(firstValue / secondValue);
-        break;
+    if (!isNaN(firstValue) && !isNaN(secondValue)) {
+      switch (operator) {
+        case "add":
+          setResult(firstValue + secondValue);
+          break;
+        case "sub":
+          setResult(firstValue - secondValue);
+          break;
+        case "multiply":
+          setResult(firstValue * secondValue);
+          break;
+        case "divide":
+          setResult(firstValue / secondValue);
+          break;
+      }
+    } else {
+      setResult("Invalid Number");
     }
   }
 
